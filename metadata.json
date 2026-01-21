@@ -1,0 +1,8 @@
+
+{
+  "name": "LuxAlarm - Light Activated Alarm",
+  "description": "An uncompromising alarm clock that only shuts off when your camera detects intense light. Perfect for heavy sleepers who need to face the sun to wake up.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
